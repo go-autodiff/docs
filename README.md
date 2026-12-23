@@ -7,7 +7,7 @@
 <https://go-autodiff.github.io/docs/>.
 
 A [Hugo](https://gohugo.io/) site with the [tannevaled/hextra](https://github.com/tannevaled/hextra)
-fork of the [Hextra](https://github.com/imfing/hextra) theme (pinned to v0.16.0),
+fork of the [Hextra](https://github.com/imfing/hextra) theme (pinned to v0.26.0),
 built the same way as the [go-numerics documentation](https://github.com/go-numerics/docs),
 with go-autodiff's branding. go-autodiff is **planned, wave 2**
 ([PLAN.md](https://github.com/go-scikit/roadmap/blob/main/PLAN.md)): no library is released, so the pages state the scope,
@@ -50,7 +50,7 @@ roadmap. Change the text in the roadmap first, then here.
 | `layouts/_partials/custom/content-begin.html` | the outdated-version banner (reads `versions.json`) |
 | `layouts/_partials/favicons.html` | the brand's favicons |
 | `assets/css/custom.css` | the brand lime green as Hextra's primary colour, the table headers |
-| `themes/hextra` | submodule: [tannevaled/hextra](https://github.com/tannevaled/hextra), pinned to v0.16.0 |
+| `themes/hextra` | submodule: [tannevaled/hextra](https://github.com/tannevaled/hextra), pinned to v0.26.0 |
 | `branding` | submodule: [go-autodiff/brand](https://github.com/go-autodiff/brand) (the mark, its PNGs and ICO) |
 | `scripts/publish-version.sh` | puts one build into a `gh-pages` checkout and rewrites `versions.json`, `latest` and the root redirect |
 
